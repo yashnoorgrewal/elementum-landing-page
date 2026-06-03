@@ -1,16 +1,17 @@
-# React + Vite
+# Elementum - High-Fidelity Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A functional, pixel-perfect responsive landing page built from a Figma design blueprint using React, Vite, and modern CSS layout models.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+Check out the live deployment here: [https://assignment-app-nine-ashen.vercel.app](https://assignment-app-nine-ashen.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Key Implementations
+- **Component-Driven Architecture:** Repetitive layouts (like navigation link modules and service offerings rows) are broken down into reusable React child elements.
+- **Dynamic Data Rendering:** Content text layers and component parameters are isolated into structured configuration arrays and rendered smoothly using JavaScript mapping loops (`.map`).
+- **Responsive Fluid UI:** Built entirely using scalable modern layout wrappers (Flexbox/Grid mechanisms) and media query breakpoints, ensuring smooth visual stability on desktop, tablet, and mobile devices.
+- **Micro-Interactions & Transitions:** Features custom high-performance interactive states, including cubic-bezier spring scaling transitions on scattered team images, inner-mask image zooms, and subtle positional vector angles on testimonial blocks.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **Frontend Framework:** React (with Vite tooling)
+- **Styling Layer:** Native CSS Layouts & Custom Variables
+- **Deployment Platform:** Vercel Production Ecosystem
